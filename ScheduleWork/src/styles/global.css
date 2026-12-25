@@ -1,0 +1,23 @@
+body {
+	color: #4f4f4f;
+	background: #fafafa;
+	font-family: Arial, sans-serif;
+	font-size: 14px;
+	height: 100%;
+}
+._container {
+	max-width: 1290px;
+	padding: 0 15px 0 15px;
+	margin: 0 auto;
+}
+.wrapper {
+	width: 100%;
+	min-height: 100%;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+}
+
+main {
+	flex-grow: 1;
+}

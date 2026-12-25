@@ -1,0 +1,46 @@
+main {
+	width: 100%;
+	margin-top: 10px;
+	font-size: 12px;
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+.header__main {
+	display: grid;
+	grid-template-columns: 4fr 8fr 2fr;
+	grid-template-rows: fr;
+	grid-column-gap: 2px;
+	text-align: center;
+	cursor: pointer;
+}
+._start {
+	display: grid;
+	grid-template-columns: 8% 35% repeat(2, 3fr);
+	grid-column-gap: 2px;
+}
+._days {
+	display: grid;
+	grid-template-columns: repeat(31, 1fr);
+	grid-column-gap: 2px;
+}
+._daysItem {
+}
+._end {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr) 50%;
+	grid-column-gap: 2px;
+}
+li {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	outline: 1px solid #4f4f4f;
+	border-radius: 1px;
+	padding: 2px 2px;
+}
+._focus {
+	outline: 2px solid #e43617;
+	scale: 1.03;
+	transition: 0.3s ease;
+}

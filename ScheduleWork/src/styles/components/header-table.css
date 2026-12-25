@@ -1,0 +1,10 @@
+.header__head {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 10px;
+}
+.select__list {
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+}

@@ -1,0 +1,12 @@
+.footer__table {
+	display: flex;
+	justify-content: space-between;
+	flex-shrink: 0;
+	margin-bottom: 15px;
+}
+
+.footer__table_box {
+	display: flex;
+	justify-content: end;
+	gap: 15px;
+}

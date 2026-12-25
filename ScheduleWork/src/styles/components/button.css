@@ -1,0 +1,17 @@
+.button {
+	align-items: center;
+	padding: 5px 15px;
+	border: 1px solid #4f4f4f;
+	border-radius: 4px;
+	cursor: pointer;
+	background-color: #ffffff;
+	transition: all 0.3s;
+}
+.button:hover {
+	outline: none; /* Убираем стандартную обводку */
+	box-shadow: 0 0 0 1px #4caf50; /* Тонкая внутренняя тень */
+}
+
+.button:active {
+	transform: translateY(1px); /* Имитация нажатия */
+}
